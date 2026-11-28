@@ -36,7 +36,7 @@ statistical-market-analysis-engine/
 Python 3.10 or newer is recommended.
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/statistical-market-analysis-engine.git
+git clone https://github.com/James-Roman-Code/statistical-market-analysis-engine.git
 cd statistical-market-analysis-engine
 python -m venv .venv
 ```
